@@ -11,7 +11,7 @@ Course work for MET CS555 (Data Analysis and Visualization) — Chris Davis.
 | `module-3/` | Homework 3 — fish meals and mercury levels |
 | `module-4/` | Homework 4 — occupational prestige regression |
 | `module-5/` | Placeholder |
-| `module-6/` | Placeholder |
+| `module-6/` | Homework 6 — body temperature, sex, and heart rate (logistic regression) |
 | `term-project/` | Placeholder |
 
 Each completed module usually includes:
